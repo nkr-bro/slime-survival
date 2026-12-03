@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://clfns50n68x12"]
+
+[ext_resource type="Script" uid="uid://bpy3icagplsgp" path="res://scene/shop_menu.gd" id="1_t4dkq"]
+
+[node name="ShopMenu" type="Control" unique_id=1700633461]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_t4dkq")
+
+[node name="Panel" type="Panel" parent="." unique_id=110726916]
+layout_mode = 0
+offset_right = 1163.0
+offset_bottom = 658.0
+pivot_offset = Vector2(327, 266)
+
+[node name="Button" type="Button" parent="Panel" unique_id=790294847]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 56.0
+offset_top = 87.0
+offset_right = 624.0
+offset_bottom = 233.0
+theme_override_font_sizes/font_size = 50
+text = "RUN + 1
+2GOLD"
+
+[node name="Button2" type="Button" parent="Panel" unique_id=16934474]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 68.0
+offset_top = 255.0
+offset_right = 613.0
+offset_bottom = 422.0
+theme_override_font_sizes/font_size = 38
+text = "HITTBOX 
+SIZE + 2
+10 GOLD"
+
+[node name="Button4" type="Button" parent="Panel" unique_id=1798863565]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 755.0
+offset_top = 67.0
+offset_right = 1108.0
+offset_bottom = 440.0
+theme_override_font_sizes/font_size = 50
+text = "DAMAGE + 1
+3 GOLD"
+
+[node name="Button7" type="Button" parent="Panel" unique_id=1875806904]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 9.0
+offset_top = 597.0
+offset_right = 104.0
+offset_bottom = 639.0
+theme_override_font_sizes/font_size = 12
+text = "MY DREAM SEE 
+EUROPA"
+
+[node name="Button9" type="Button" parent="Panel" unique_id=307502566]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 297.0
+offset_top = 454.0
+offset_right = 810.0
+offset_bottom = 601.0
+theme_override_font_sizes/font_size = 50
+text = "CLOSE"
+
+[connection signal="pressed" from="Panel/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Panel/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Panel/Button4" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="Panel/Button9" to="." method="_on_button_9_pressed"]

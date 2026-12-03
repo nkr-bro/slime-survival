@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ddjv6e8wxsc2j"
+path="res://.godot/imported/slime-shoot.ogg-8faa8591fd961b0c29430d31d28dce5e.oggvorbisstr"
+
+[deps]
+
+source_file="res://Mix of SFX by Ivokard/slime-shoot.ogg"
+dest_files=["res://.godot/imported/slime-shoot.ogg-8faa8591fd961b0c29430d31d28dce5e.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

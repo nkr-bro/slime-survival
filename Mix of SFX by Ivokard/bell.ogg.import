@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://vvbtqr5c05a6"
+path="res://.godot/imported/bell.ogg-2e058af2acd7ffd10a23fcd5bc20545b.oggvorbisstr"
+
+[deps]
+
+source_file="res://Mix of SFX by Ivokard/bell.ogg"
+dest_files=["res://.godot/imported/bell.ogg-2e058af2acd7ffd10a23fcd5bc20545b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

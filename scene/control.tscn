@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://dvn0x8kukoqxx"]
+
+[ext_resource type="Texture2D" uid="uid://crk56n8p2lpd5" path="res://Background_Hills_v1/_PNG/background1.png" id="1_8g54p"]
+[ext_resource type="Script" uid="uid://bspfpq2i730dq" path="res://scene/control.gd" id="1_j0f1v"]
+[ext_resource type="Texture2D" uid="uid://yojsvh0cw4gg" path="res://Background_Hills_v1/_PNG/background2.png" id="2_j0f1v"]
+[ext_resource type="Texture2D" uid="uid://b2bl1w4t8u0sq" path="res://Background_Hills_v1/_PNG/background3.png" id="3_p0pm5"]
+[ext_resource type="Texture2D" uid="uid://ccvd6tcijvrnn" path="res://Background_Hills_v1/_PNG/background4.png" id="4_1pgdv"]
+
+[node name="Control" type="Control" unique_id=257907793]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_j0f1v")
+
+[node name="Background1" type="Sprite2D" parent="." unique_id=1563255938]
+position = Vector2(607.50006, 320)
+scale = Vector2(1.9140625, 1.6718751)
+texture = ExtResource("1_8g54p")
+
+[node name="Background2" type="Sprite2D" parent="." unique_id=331591673]
+position = Vector2(605.00006, 318)
+scale = Vector2(1.875, 1.6822917)
+texture = ExtResource("2_j0f1v")
+
+[node name="Background3" type="Sprite2D" parent="." unique_id=20675979]
+position = Vector2(611, 316.50003)
+scale = Vector2(1.8906251, 1.6328125)
+texture = ExtResource("3_p0pm5")
+
+[node name="Background4" type="Sprite2D" parent="." unique_id=626663369]
+position = Vector2(606.50006, 323)
+scale = Vector2(1.9015627, 1.6354166)
+texture = ExtResource("4_1pgdv")
+
+[node name="Label" type="Label" parent="." unique_id=1806655788]
+layout_mode = 0
+offset_left = 329.0
+offset_top = 57.0
+offset_right = 846.0
+offset_bottom = 264.0
+theme_override_colors/font_color = Color(0.54509807, 0, 1, 1)
+theme_override_font_sizes/font_size = 60
+text = "YOU WIN WAWE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="play playagain" type="Button" parent="." unique_id=2024727482]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.017
+anchor_bottom = 0.027
+offset_left = 78.0
+offset_top = 310.0
+offset_right = 492.416
+offset_bottom = 422.504
+
+[node name="Label" type="Label" parent="play playagain" unique_id=1371383757]
+layout_mode = 0
+offset_left = -2.0
+offset_top = 2.0
+offset_right = 421.0
+offset_bottom = 133.0
+theme_override_font_sizes/font_size = 45
+text = "PLAY AGAIN
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="mainmenu" type="Button" parent="." unique_id=757171128]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.017
+anchor_bottom = 0.027
+offset_left = 706.0
+offset_top = 312.0
+offset_right = 1120.416
+offset_bottom = 420.504
+
+[node name="Label" type="Label" parent="mainmenu" unique_id=1250599683]
+layout_mode = 0
+offset_left = 3.0
+offset_top = -2.0
+offset_right = 426.0
+offset_bottom = 105.0
+theme_override_font_sizes/font_size = 50
+text = "MAIN MENU
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="quit" type="Button" parent="." unique_id=1478961249]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.017
+anchor_bottom = 0.027
+offset_left = 414.0
+offset_top = 475.0
+offset_right = 828.416
+offset_bottom = 583.504
+
+[node name="Label" type="Label" parent="quit" unique_id=2120272351]
+layout_mode = 0
+offset_left = 10.0
+offset_top = -1.0
+offset_right = 433.0
+offset_bottom = 140.0
+theme_override_font_sizes/font_size = 50
+text = "QUIT THE GAME"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="play playagain" to="." method="_on_play_playagain_pressed"]
+[connection signal="pressed" from="mainmenu" to="." method="_on_mainmenu_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]

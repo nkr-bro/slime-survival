@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c80h8m5liwh0x"]
+
+[node name="home" type="Node2D" unique_id=1450462120]
+
+[node name="TileMap" type="TileMap" parent="." unique_id=1342542404]
+format = 2

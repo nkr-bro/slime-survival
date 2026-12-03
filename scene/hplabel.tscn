@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b5qdewb2piab1"]
+
+[ext_resource type="Script" uid="uid://dy22ah5b8s687" path="res://scene/hplabel.gd" id="1_hp4ay"]
+
+[node name="hplabel" type="Label" unique_id=35058043]
+visible = false
+offset_left = -58.0
+offset_top = -51.0
+offset_right = 68.0
+offset_bottom = 18.0
+theme_override_colors/font_color = Color(0.13325289, 0.26369345, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "+2HP"
+horizontal_alignment = 1
+script = ExtResource("1_hp4ay")

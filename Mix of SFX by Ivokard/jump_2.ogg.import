@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://becrer78bcmxs"
+path="res://.godot/imported/jump_2.ogg-c4b3f03e27dd0d54e041b535dea297f9.oggvorbisstr"
+
+[deps]
+
+source_file="res://Mix of SFX by Ivokard/jump_2.ogg"
+dest_files=["res://.godot/imported/jump_2.ogg-c4b3f03e27dd0d54e041b535dea297f9.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,125 @@
+[gd_scene format=3 uid="uid://cej3ty7b0jed2"]
+
+[ext_resource type="Texture2D" uid="uid://crk56n8p2lpd5" path="res://Background_Hills_v1/_PNG/background1.png" id="1_4vgkq"]
+[ext_resource type="Script" uid="uid://cc1lxgqkylkfl" path="res://scene/play_avain.gd" id="1_su8ls"]
+[ext_resource type="Texture2D" uid="uid://yojsvh0cw4gg" path="res://Background_Hills_v1/_PNG/background2.png" id="2_gc317"]
+[ext_resource type="Texture2D" uid="uid://b2bl1w4t8u0sq" path="res://Background_Hills_v1/_PNG/background3.png" id="3_0b6s2"]
+[ext_resource type="Texture2D" uid="uid://ccvd6tcijvrnn" path="res://Background_Hills_v1/_PNG/background4.png" id="4_kdocr"]
+[ext_resource type="Script" uid="uid://gyoj7jygtt7w" path="res://scene/day_count.gd" id="6_0b6s2"]
+
+[node name="GAmeower" type="Control" unique_id=1893927153]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background1" type="Sprite2D" parent="." unique_id=911677565]
+position = Vector2(576.5, 322.5)
+scale = Vector2(1.7859374, 1.6848958)
+texture = ExtResource("1_4vgkq")
+
+[node name="Background2" type="Sprite2D" parent="." unique_id=106615661]
+position = Vector2(574.5, 322.49994)
+scale = Vector2(1.7953126, 1.7265624)
+texture = ExtResource("2_gc317")
+
+[node name="Background3" type="Sprite2D" parent="." unique_id=608554389]
+position = Vector2(573, 329)
+scale = Vector2(1.7874999, 1.6822916)
+texture = ExtResource("3_0b6s2")
+
+[node name="Background4" type="Sprite2D" parent="." unique_id=1489178671]
+position = Vector2(573.50006, 325)
+scale = Vector2(1.7890629, 1.6927084)
+texture = ExtResource("4_kdocr")
+
+[node name="Label" type="Label" parent="." unique_id=1902259171]
+layout_mode = 0
+offset_left = 7.0
+offset_top = -1.0
+offset_right = 1152.0
+offset_bottom = 649.0
+theme_override_colors/font_color = Color(0.8235294, 0, 0.10980392, 1)
+theme_override_font_sizes/font_size = 90
+text = "GAME OWER
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="play_avain" type="Button" parent="." unique_id=941191676]
+layout_mode = 0
+offset_left = 406.0
+offset_top = 328.0
+offset_right = 813.0
+offset_bottom = 421.0
+script = ExtResource("1_su8ls")
+
+[node name="Label" type="Label" parent="play_avain" unique_id=152620246]
+layout_mode = 0
+offset_left = 2.0
+offset_top = -1.0
+offset_right = 404.0
+offset_bottom = 94.0
+theme_override_font_sizes/font_size = 35
+text = "PLAY AGAIN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="mainmenu" type="Button" parent="." unique_id=239074598]
+layout_mode = 0
+offset_left = 410.0
+offset_top = 462.0
+offset_right = 817.0
+offset_bottom = 555.0
+
+[node name="Label2" type="Label" parent="mainmenu" unique_id=765185355]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 1.0
+offset_right = 404.0
+offset_bottom = 96.0
+theme_override_font_sizes/font_size = 35
+text = "MAIN MENU"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="count" type="Label" parent="." unique_id=1174739154]
+layout_mode = 0
+offset_left = 18.0
+offset_right = 195.0
+offset_bottom = 101.0
+theme_override_colors/font_color = Color(0, 0, 0.7592214, 1)
+theme_override_font_sizes/font_size = 50
+text = "SLIMES DEATH"
+
+[node name="best" type="Label" parent="." unique_id=1734768990]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.59300005
+anchor_bottom = 0.132
+offset_left = 920.0
+offset_top = 1.0
+offset_right = 463.86395
+offset_bottom = 15.463997
+theme_override_colors/font_color = Color(0, 0, 0.7607843, 1)
+theme_override_font_sizes/font_size = 50
+text = "BEST "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="day_count" type="Label" parent="." unique_id=1674349287]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 81.0
+offset_right = 368.0
+offset_bottom = 141.0
+theme_override_font_sizes/font_size = 50
+text = "DAY"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("6_0b6s2")
+
+[connection signal="pressed" from="play_avain" to="play_avain" method="_on_pressed"]
+[connection signal="pressed" from="mainmenu" to="play_avain" method="_on_mainmenu_pressed"]

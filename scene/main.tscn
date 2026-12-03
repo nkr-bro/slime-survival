@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://cysk0a3fto55b"]
+
+[ext_resource type="Script" uid="uid://cnbhpf2qcmxf2" path="res://scripts/button.gd" id="1_itxqv"]
+[ext_resource type="Texture2D" uid="uid://crk56n8p2lpd5" path="res://Background_Hills_v1/_PNG/background1.png" id="1_v0l8b"]
+[ext_resource type="Texture2D" uid="uid://yojsvh0cw4gg" path="res://Background_Hills_v1/_PNG/background2.png" id="2_brvut"]
+[ext_resource type="Texture2D" uid="uid://b2bl1w4t8u0sq" path="res://Background_Hills_v1/_PNG/background3.png" id="3_0ha60"]
+[ext_resource type="Texture2D" uid="uid://ccvd6tcijvrnn" path="res://Background_Hills_v1/_PNG/background4.png" id="4_0ha60"]
+
+[node name="Node2D" type="Node2D" unique_id=1672236144]
+
+[node name="Background1" type="Sprite2D" parent="." unique_id=452752203]
+position = Vector2(578.00006, 326.5)
+scale = Vector2(1.7906252, 1.6901042)
+texture = ExtResource("1_v0l8b")
+
+[node name="Background2" type="Sprite2D" parent="." unique_id=358991076]
+position = Vector2(574.5, 321.00003)
+scale = Vector2(1.7828125, 1.6927083)
+texture = ExtResource("2_brvut")
+
+[node name="Background3" type="Sprite2D" parent="." unique_id=1396946966]
+position = Vector2(579.00006, 329)
+scale = Vector2(1.796875, 1.6875)
+texture = ExtResource("3_0ha60")
+
+[node name="Background4" type="Sprite2D" parent="." unique_id=1809470731]
+position = Vector2(571, 328.5)
+scale = Vector2(1.778125, 1.7109375)
+texture = ExtResource("4_0ha60")
+
+[node name="Button" type="Button" parent="." unique_id=550094298]
+offset_left = 298.0
+offset_top = 89.0
+offset_right = 844.0
+offset_bottom = 279.0
+theme_override_font_sizes/font_size = 100
+text = "PLAY"
+script = ExtResource("1_itxqv")
+
+[node name="Quit" type="Button" parent="." unique_id=935242672]
+offset_left = 292.0
+offset_top = 329.0
+offset_right = 838.0
+offset_bottom = 519.0
+theme_override_font_sizes/font_size = 100
+text = "QUIT"
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="pressed" from="Quit" to="Button" method="_on_quit_pressed"]

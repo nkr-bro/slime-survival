@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cijespl58yy0"
+path="res://.godot/imported/hit_1.ogg-6033e922ddf454f71f71b95c8c7ea4c8.oggvorbisstr"
+
+[deps]
+
+source_file="res://Mix of SFX by Ivokard/hit_1.ogg"
+dest_files=["res://.godot/imported/hit_1.ogg-6033e922ddf454f71f71b95c8c7ea4c8.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

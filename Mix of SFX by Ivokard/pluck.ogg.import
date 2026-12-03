@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dwn1yqpl2wc0o"
+path="res://.godot/imported/pluck.ogg-048027aa90c513653b50309df8d561b7.oggvorbisstr"
+
+[deps]
+
+source_file="res://Mix of SFX by Ivokard/pluck.ogg"
+dest_files=["res://.godot/imported/pluck.ogg-048027aa90c513653b50309df8d561b7.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

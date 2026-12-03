@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://wuulktpd0pv8"
+path="res://.godot/imported/bass_thud.ogg-7693812a6021f442729d6de954d5f6af.oggvorbisstr"
+
+[deps]
+
+source_file="res://Mix of SFX by Ivokard/bass_thud.ogg"
+dest_files=["res://.godot/imported/bass_thud.ogg-7693812a6021f442729d6de954d5f6af.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

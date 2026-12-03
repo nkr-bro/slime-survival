@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://vkbfe0lqs4lm"
+path="res://.godot/imported/scifi_pad.ogg-9c553721284ead18480c5df7c564487d.oggvorbisstr"
+
+[deps]
+
+source_file="res://Mix of SFX by Ivokard/scifi_pad.ogg"
+dest_files=["res://.godot/imported/scifi_pad.ogg-9c553721284ead18480c5df7c564487d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
