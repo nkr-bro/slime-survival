@@ -630,7 +630,6 @@ layer_3/tile_data = PackedInt32Array(917544, 4, 1, 983080, 4, 2, 1048616, 4, 3, 
 position = Vector2(851, 59)
 
 [node name="player" parent="." unique_id=1973434517 instance=ExtResource("1_rgtto")]
-visible = false
 y_sort_enabled = true
 position = Vector2(559, 299)
 
@@ -642,16 +641,13 @@ limit_right = 1165
 limit_bottom = 650
 
 [node name="player2" parent="." unique_id=170854366 instance=ExtResource("1_rgtto")]
-visible = false
 position = Vector2(559, 299)
 
 [node name="Spawner" parent="." unique_id=1917831773 instance=ExtResource("12_v66k7")]
-visible = false
 position = Vector2(559, 299)
 enemy_scene = ExtResource("11_8vfk2")
 
 [node name="Colision" type="StaticBody2D" parent="." unique_id=670858481]
-visible = false
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Colision" unique_id=907587848]
 polygon = PackedVector2Array(991, 530, 994, 468, 1066, 467, 1073, 530, 1146, 531, 1149, 639, 831, 639, 833, 531)
@@ -663,7 +659,6 @@ polygon = PackedVector2Array(3, 653, 1163, 653, 1165, -15, -2, -15, 0, 633, -51,
 polygon = PackedVector2Array(0, 226, 365, 224, 369, -18, 2, -19)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=591842545]
-visible = false
 color = Color(0.8862616, 0.88626146, 0.8862615, 1)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=559766091]
@@ -671,16 +666,13 @@ libraries/ = SubResource("AnimationLibrary_44fbv")
 autoplay = &"day_night"
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=635908698]
-visible = false
 
 [node name="ShopMenu" parent="UI" unique_id=1700633461 instance=ExtResource("16_4m74h")]
-visible = false
 anchors_preset = -1
 anchor_bottom = 1.103
 offset_bottom = -66.74402
 
 [node name="HPbar" type="ProgressBar" parent="UI" unique_id=1825012532]
-visible = false
 offset_left = 7.0
 offset_top = -14.0
 offset_right = 167.0
@@ -700,7 +692,6 @@ text = "100"
 vertical_alignment = 1
 
 [node name="ProgressBar" type="ProgressBar" parent="UI" unique_id=1576577623]
-visible = false
 offset_left = 200.0
 offset_top = -10.0
 offset_right = 358.0
@@ -734,7 +725,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="change" type="Timer" parent="UI" unique_id=1977832955]
-wait_time = 5.0
+wait_time = 180.0
 one_shot = true
 autostart = true
 
@@ -762,7 +753,6 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="shop" type="Area2D" parent="." unique_id=206826579]
-visible = false
 collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="shop" unique_id=972880691]
@@ -779,19 +769,15 @@ theme_override_font_sizes/font_size = 12
 text = "SHOP PRESS E"
 
 [node name="SPawntop" type="Marker2D" parent="." unique_id=410076909]
-visible = false
 position = Vector2(5, 234)
 
 [node name="Spawn" type="Marker2D" parent="." unique_id=1819459795]
-visible = false
 position = Vector2(1147, 495)
 
 [node name="left" type="Marker2D" parent="." unique_id=746399207]
-visible = false
 position = Vector2(1156, 3)
 
 [node name="right" type="Marker2D" parent="." unique_id=1286168361]
-visible = false
 position = Vector2(3, 648)
 
 [node name="day" type="Timer" parent="." unique_id=1807730105]
