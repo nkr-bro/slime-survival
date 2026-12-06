@@ -1,7 +1,6 @@
 
 # Slime Survival
-
-You spawn on a map and have 180 seconds to fight slimes, earn gold, and buy upgrades. After that, three waves of slimes begin. Defeat them all to win.
+This is a survival game. You have 180 seconds to survive on the island and upgrade your character before the waves of slimes begin. After the first wave, you have a 30-second break.
 
 ## Screenshot
 
@@ -16,6 +15,6 @@ You spawn on a map and have 180 seconds to fight slimes, earn gold, and buy upgr
 
 ## How to Play
 
-Play in your browser on itch.io: **[add your link here]**.
+Play in your browser on itch.io: **https://nkr-bro.itch.io/slime-survival*.
 
 You can also download this project, open `project.godot` in Godot 4, and press **Play**.
