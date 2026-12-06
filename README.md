@@ -15,6 +15,6 @@ This is a survival game. You have 180 seconds to survive on the island and upgra
 
 ## How to Play
 
-Play in your browser on itch.io: **https://nkr-bro.itch.io/slime-survival*.
+Play in your browser on itch.io: *https://nkr-bro.itch.io/slime-survival*.
 
 You can also download this project, open `project.godot` in Godot 4, and press **Play**.
